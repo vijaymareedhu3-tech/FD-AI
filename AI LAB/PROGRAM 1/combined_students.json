@@ -1,0 +1,128 @@
+[
+    {
+        "id": 1,
+        "name": "Aarav Sharma",
+        "marks": {
+            "math": 88,
+            "science": 92,
+            "english": 79,
+            "computer": 95
+        },
+        "total": 354,
+        "percentage": 88.5,
+        "grade": "A",
+        "result": "Pass",
+        "extra_info": {
+            "email": "Sincere@april.biz",
+            "phone": "1-770-736-8031 x56442",
+            "city": "Gwenborough",
+            "company": "Romaguera-Crona",
+            "data_source": "API"
+        }
+    },
+    {
+        "id": 2,
+        "name": "Fatima Khan",
+        "marks": {
+            "math": 76,
+            "science": 81,
+            "english": 88,
+            "computer": 70
+        },
+        "total": 315,
+        "percentage": 78.75,
+        "grade": "B",
+        "result": "Pass",
+        "extra_info": {
+            "email": "Shanna@melissa.tv",
+            "phone": "010-692-6593 x09125",
+            "city": "Wisokyburgh",
+            "company": "Deckow-Crist",
+            "data_source": "API"
+        }
+    },
+    {
+        "id": 3,
+        "name": "Rohit Verma",
+        "marks": {
+            "math": 60,
+            "science": 65,
+            "english": 55,
+            "computer": 70
+        },
+        "total": 250,
+        "percentage": 62.5,
+        "grade": "C",
+        "result": "Pass",
+        "extra_info": {
+            "email": "Nathan@yesenia.net",
+            "phone": "1-463-123-4447",
+            "city": "McKenziehaven",
+            "company": "Romaguera-Jacobson",
+            "data_source": "API"
+        }
+    },
+    {
+        "id": 4,
+        "name": "Sneha Reddy",
+        "marks": {
+            "math": 95,
+            "science": 92,
+            "english": 90,
+            "computer": 94
+        },
+        "total": 371,
+        "percentage": 92.75,
+        "grade": "A+",
+        "result": "Pass",
+        "extra_info": {
+            "email": "Julianne.OConner@kory.org",
+            "phone": "493-170-9623 x156",
+            "city": "South Elvis",
+            "company": "Robel-Corkery",
+            "data_source": "API"
+        }
+    },
+    {
+        "id": 5,
+        "name": "Imran Ali",
+        "marks": {
+            "math": 63,
+            "science": 58,
+            "english": 71,
+            "computer": 66
+        },
+        "total": 258,
+        "percentage": 64.5,
+        "grade": "C",
+        "result": "Pass",
+        "extra_info": {
+            "email": "Lucio_Hettinger@annie.ca",
+            "phone": "(254)954-1289",
+            "city": "Roscoeview",
+            "company": "Keebler LLC",
+            "data_source": "API"
+        }
+    },
+    {
+        "id": 6,
+        "name": "Priya Nair",
+        "marks": {
+            "math": 34,
+            "science": 41,
+            "english": 50,
+            "computer": 39
+        },
+        "total": 164,
+        "percentage": 41.0,
+        "grade": "F",
+        "result": "Fail",
+        "extra_info": {
+            "email": "Karley_Dach@jasper.info",
+            "phone": "1-477-935-8478 x6430",
+            "city": "South Christy",
+            "company": "Considine-Lockman",
+            "data_source": "API"
+        }
+    }
+]
